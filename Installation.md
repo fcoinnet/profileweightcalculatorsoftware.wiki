@@ -8,3 +8,4 @@
 1. Install via pip:
    ```bash
    pip install profile-calculator
+profile-calculator --version
